@@ -91,6 +91,9 @@ main h2{color:var(--g)}
 @media(max-width:760px){.cards .card{width:100%}.row.four{grid-template-columns:repeat(2,minmax(0,1fr))}.head .cnum{min-width:0;width:auto}.head .cnum img{height:64px}}
 @media(max-width:600px){.row:not(.four){flex-direction:column}.row:not(.four)>.ph{flex:none;width:100%}}
 .ph.ok{font-size:0}
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;justify-items:center}
+.ring{max-width:none;grid-template-columns:minmax(0,1fr) 180px minmax(0,1fr)}
+@media(max-width:760px){.ring{grid-template-columns:minmax(0,1fr) 110px minmax(0,1fr)}}
 </style></head><body>
 <header><div class="w"><a class="logo" href="#home" aria-label="Home"><img src="images/logo.png" alt="Jaxinthe" onerror="this.replaceWith('Jax.')"></a><nav id="nav"></nav></div></header>
 <main id="app"></main>
